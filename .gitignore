@@ -1,0 +1,23 @@
+.DS_Store
+
+# Local assistant/workspace metadata
+.git/
+.agents/
+.codex/
+
+# Environment files
+.env
+php_ischool_notes/.env
+
+# PHP dependencies
+php_ischool_notes/vendor/
+
+# Runtime storage
+php_ischool_notes/storage/cache/*
+php_ischool_notes/storage/logs/*
+php_ischool_notes/storage/uploads/*
+
+# Keep storage folders trackable
+!php_ischool_notes/storage/cache/.gitkeep
+!php_ischool_notes/storage/logs/.gitkeep
+!php_ischool_notes/storage/uploads/.gitkeep

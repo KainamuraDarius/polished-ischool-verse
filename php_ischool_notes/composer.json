@@ -1,0 +1,24 @@
+{
+  "name": "ischoolverse/ischool-notes",
+  "description": "Module B iSchool Notes built with PHP 8.3, MVC, PDO, and PostgreSQL.",
+  "type": "project",
+  "require": {
+    "php": "^8.3",
+    "ext-pdo": "*",
+    "ext-pdo_pgsql": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "ISchoolNotes\\": "app/"
+    },
+    "files": [
+      "app/Support/helpers.php"
+    ]
+  },
+  "scripts": {
+    "migrate": "php bin/migrate.php",
+    "seed": "php bin/seed.php",
+    "serve": "php -S 127.0.0.1:8080 -t public"
+  }
+}
